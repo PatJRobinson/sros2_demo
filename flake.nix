@@ -22,9 +22,6 @@
       devShells.${system}.default = pkgs.mkShell {
         name = "Example project";
         packages = [
-          pkgs.tmux
-          pkgs.python3Packages.libtmux # Python tmux interface
-          # ... other non-ROS packages
           (
             with pkgs.rosPackages.kilted;
             buildEnv {
